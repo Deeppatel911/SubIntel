@@ -1,4 +1,4 @@
-# SubIntel - Intelligent Subscription Management Platform
+# SubIntel - Full-stack subscription intelligence platform - Spring Boot, React, Plaid API, AWS, Docker, CI/CD.
 **SubIntel** is a full-stack financial analytics dashboard designed to help users track recurring expenses, detect forgotten subscriptions, and visualize spending habits.
 
 🔗 **Live Demo:** http://23.23.239.163:3000
